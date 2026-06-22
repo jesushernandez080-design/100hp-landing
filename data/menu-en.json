@@ -1,0 +1,1182 @@
+{
+  "restaurant": "100 HP",
+  "language": "english",
+  "menu": [
+    {
+      "categoria": "TO SNACK ON HP",
+      "platos": [
+        {
+          "id": 1,
+          "nombre": "Stuffed Potato",
+          "descripcion": "The best stuffed potato from PR with HP meat, peppers, onion and red bell pepper.",
+          "precio": 4.99,
+          "imagen": "assets/menu-photos/relleno de papa.jpeg"
+        },
+        {
+          "id": 2,
+          "nombre": "Corn Fritters",
+          "descripcion": "6 corn fritters that you must dip with mayo ketchup.",
+          "precio": 6.00
+        },
+        {
+          "id": 3,
+          "nombre": "Alcapurria",
+          "descripcion": "The heavenly combination of traditional alcapurria dough recipe. Filled with HP tomato-based meat.",
+          "precio": 6.00,
+          "imagen": "assets/menu-photos/alcapurria.jpeg"
+        }
+      ]
+    },
+    {
+      "categoria": "TURNOVERS",
+      "platos": [
+        {
+          "id": 4,
+          "nombre": "Cheese Turnover",
+          "descripcion": "Turnover with cheese that's more delicious than the ones sold at fairs.",
+          "precio": 5.25,
+          "imagen": "assets/menu-photos/empanadilla de queso.jpeg"
+        },
+        {
+          "id": 5,
+          "nombre": "Meat Turnover",
+          "descripcion": "This tastes MUCH better than the turnover from the school store. Filled with our HP meat with garlic, onion and red bell pepper! DELI-CIO-US.",
+          "precio": 6.25,
+          "imagen": "assets/menu-photos/empanadilla de carne.jpeg"
+        },
+        {
+          "id": 6,
+          "nombre": "Steak & Sweet Plantain Turnover",
+          "descripcion": "This combination beats them all. Turnover with HP meat and sweet plantain. Only for true meat lovers. Are the Vegans scared?",
+          "precio": 6.00,
+          "imagen": "assets/menu-photos/Empanadilla Bistec y Amarillo.jpeg"
+        },
+        {
+          "id": 7,
+          "nombre": "Pizza Turnover",
+          "descripcion": "Marinara made at home with fresh tomatoes, organic basil and fresh ground garlic mixed with yuca mozzarella cheese.",
+          "precio": 6.25
+        },
+        {
+          "id": 8,
+          "nombre": "Puerto Rican Conch Style Turnover",
+          "descripcion": "Not even in Cabo Rojo will you eat a turnover like this. If you're allergic to seafood, our extraordinary HP Conch is like a religious experience. Your eyes will water!",
+          "precio": 7.25,
+          "imagen": "assets/menu-photos/Carrucho.jpeg"
+        }
+      ]
+    },
+    {
+      "categoria": "CREOLE FOOD HP",
+      "platos": [
+        {
+          "id": 9,
+          "nombre": "Island-Style Garlic Chicken",
+          "descripcion": "Four tostones stuffed with chicken sautéed with island-style garlic.",
+          "precio": 13.00
+        },
+        {
+          "id": 10,
+          "nombre": "Alcapurria Combo",
+          "descripcion": "Phones in the house! We have alcapurrias filled with our HP meat accompanied by pigeon pea rice, salad and garlic bread.",
+          "precio": 14.95
+        },
+        {
+          "id": 11,
+          "nombre": "Breaded Chicken Breast with Mashed Taro",
+          "descripcion": "Breaded and delicious! The duo you didn't know you needed.",
+          "precio": 16.95
+        },
+        {
+          "id": 12,
+          "nombre": "Stuffed Potatoes Combo",
+          "descripcion": "For the savings enthusiast. A combo of two stuffed potatoes with rice and criollo bread. And don't forget the salad to keep fit.",
+          "precio": 16.95
+        },
+        {
+          "id": 13,
+          "nombre": "Stuffed Avocado - Mamposteao Rice",
+          "descripcion": "Stuffed avocado accompanied by tostones and HP salad.",
+          "precio": 15.00
+        },
+        {
+          "id": 14,
+          "nombre": "Stuffed Avocado - Pepper Steak",
+          "descripcion": "Stuffed avocado accompanied by tostones and HP salad.",
+          "precio": 16.00,
+          "imagen": "assets/menu-photos/aguacate relleno peper steak.jpeg"
+        },
+        {
+          "id": 15,
+          "nombre": "Stuffed Avocado - Puerto Rican Conch Style",
+          "descripcion": "Stuffed avocado accompanied by tostones and HP salad.",
+          "precio": 17.95,
+          "imagen": "assets/menu-photos/aguacate relleno carrucho.jpeg"
+        },
+        {
+          "id": 16,
+          "nombre": "Stuffed Avocado - Steak",
+          "descripcion": "Stuffed avocado accompanied by tostones and HP salad.",
+          "precio": 16.00,
+          "imagen": "assets/menu-photos/aguacate relleno bistec.jpeg"
+        },
+        {
+          "id": 17,
+          "nombre": "Chicken Milanese",
+          "descripcion": "Say 'Vive Italia' when you try this dish. Chicken breast with HP Swiss cheese and our delicious 'Mama Mia' sauce. All accompanied by our delicious mashed plantains and HP salad!",
+          "precio": 17.95
+        },
+        {
+          "id": 18,
+          "nombre": "Linguine with Bolognese Sauce",
+          "descripcion": "Linguine pasta in our secret 'mamamia' sauce, accompanied by Impossible meat and served with two crispy garlic breads. An explosion of flavors in every bite!",
+          "precio": 17.95
+        },
+        {
+          "id": 19,
+          "nombre": "HP Mixed Plate",
+          "descripcion": "The most creole plate you will ever eat. Onion steak with white rice, grandmother's pink beans 100% HP, tostones, salad and a slice of avocado.",
+          "precio": 15.95
+        },
+        {
+          "id": 20,
+          "nombre": "HP Mixed Plate Remix",
+          "descripcion": "If the OG version is delicious, imagine the remix. This is a delicious Cuban picadillo with white rice, grandmother's pink beans 100% HP, tostones, salad and a slice of avocado.",
+          "precio": 16.95
+        },
+        {
+          "id": 21,
+          "nombre": "Puerto Rican Conch Style HP",
+          "descripcion": "Not even in the Naguabo Waterfront will you eat conch like here. This has three tostones filled with conch and comes with mayo ketchup. Come on, dare to try it!",
+          "precio": 17.25
+        },
+        {
+          "id": 22,
+          "nombre": "Mashed Sweet Plantains - Steak",
+          "descripcion": "Mashed sweet plantains stuffed with delicious mozzarella cheese. Accompanied by white rice and fresh salad with pico de gallo.",
+          "precio": 15.00
+        },
+        {
+          "id": 23,
+          "nombre": "Mashed Sweet Plantains - Chicken",
+          "descripcion": "Mashed sweet plantains stuffed with delicious mozzarella cheese. Accompanied by white rice and fresh salad with pico de gallo.",
+          "precio": 15.00
+        },
+        {
+          "id": 24,
+          "nombre": "Mashed Sweet Plantains - Impossible",
+          "descripcion": "Mashed sweet plantains stuffed with delicious mozzarella cheese. Accompanied by white rice and fresh salad with pico de gallo.",
+          "precio": 16.95
+        },
+        {
+          "id": 25,
+          "nombre": "Mashed Sweet Plantains - Puerto Rican Conch Style",
+          "descripcion": "Mashed sweet plantains stuffed with delicious mozzarella cheese. Accompanied by white rice and fresh salad with pico de gallo.",
+          "precio": 17.95
+        },
+        {
+          "id": 26,
+          "nombre": "Plantain Pie Combo",
+          "descripcion": "Will remind you of the Cojmas all year long. A plate of plantain pie with pigeon pea rice, salad and garlic butter bread.",
+          "precio": 17.00
+        },
+        {
+          "id": 27,
+          "nombre": "Mofongo - Puerto Rican Conch Style",
+          "descripcion": "Mofongo filled with your protein of choice, accompanied by fresh salad.",
+          "precio": 23.00
+        },
+        {
+          "id": 28,
+          "nombre": "Mofongo - Steak",
+          "descripcion": "Mofongo filled with your protein of choice, accompanied by fresh salad.",
+          "precio": 22.00
+        },
+        {
+          "id": 29,
+          "nombre": "Mofongo - Pepper Steak",
+          "descripcion": "Mofongo filled with your protein of choice, accompanied by fresh salad.",
+          "precio": 22.00
+        },
+        {
+          "id": 30,
+          "nombre": "Mofongo - Impossible",
+          "descripcion": "Mofongo filled with your protein of choice, accompanied by fresh salad.",
+          "precio": 22.00
+        },
+        {
+          "id": 31,
+          "nombre": "Mofongo - Island-Style Garlic Chicken",
+          "descripcion": "Mofongo filled with your protein of choice, accompanied by fresh salad.",
+          "precio": 22.00
+        },
+        {
+          "id": 32,
+          "nombre": "Lasagna",
+          "descripcion": "Accompanied by fresh salad. You can choose between white rice, sweet plantains or tostones.",
+          "precio": 16.95,
+          "imagen": "assets/menu-photos/lasana.jpeg"
+        },
+        {
+          "id": 33,
+          "nombre": "Daily Special",
+          "descripcion": "Ask your server about today's special on the chef's recommendation.",
+          "precio": 0.00
+        }
+      ]
+    },
+    {
+      "categoria": "BURGERS HP",
+      "platos": [
+        {
+          "id": 34,
+          "nombre": "Breaded Chicken Party",
+          "descripcion": "Breaded chicken sandwich.",
+          "precio": 9.95,
+          "imagen": "assets/menu-photos/Breaded Chicken Party.jpeg"
+        },
+        {
+          "id": 35,
+          "nombre": "Spicy Chicken Sandwich",
+          "descripcion": "Spicy chicken sandwich.",
+          "precio": 15.95
+        },
+        {
+          "id": 36,
+          "nombre": "Buffalo Chicken Sandwich",
+          "descripcion": "Buffalo style chicken sandwich.",
+          "precio": 16.95
+        },
+        {
+          "id": 37,
+          "nombre": "Maui's Great Burger",
+          "descripcion": "Choose your amount of meat! American cheese, caramelized onions, fresh tomatoes, lettuce, pickles, and our Hawaiian pineapple bun. Served with French fries.",
+          "precio": 16.00,
+          "imagen": "assets/menu-photos/mauis.jpeg"
+        },
+        {
+          "id": 38,
+          "nombre": "1 Portion of Meat HP",
+          "descripcion": "Burger with one portion of HP meat.",
+          "precio": 16.00
+        },
+        {
+          "id": 39,
+          "nombre": "2 Portions of Meat HP",
+          "descripcion": "Burger with two portions of HP meat.",
+          "precio": 18.00,
+          "imagen": "assets/menu-photos/2 Porciones de Carne HP.jpeg"
+        },
+        {
+          "id": 40,
+          "nombre": "3 Portions of Meat HP",
+          "descripcion": "Burger with three portions of HP meat.",
+          "precio": 21.00
+        },
+        {
+          "id": 41,
+          "nombre": "4 Portions of Meat HP",
+          "descripcion": "Burger with four portions of HP meat.",
+          "precio": 24.00
+        },
+        {
+          "id": 42,
+          "nombre": "Triple Slider HP Choriburger and BBQ Sweet Plantains",
+          "descripcion": "Three sliders with choriburger and BBQ sweet plantains.",
+          "precio": 17.00
+        }
+      ]
+    },
+    {
+      "categoria": "SAUCES",
+      "platos": [
+        {
+          "id": 43,
+          "nombre": "Ketchup",
+          "descripcion": "Traditional ketchup.",
+          "precio": 0.25
+        },
+        {
+          "id": 44,
+          "nombre": "Mayoketchup",
+          "descripcion": "Mix of mayo and ketchup.",
+          "precio": 1.50
+        },
+        {
+          "id": 45,
+          "nombre": "Mustard Aioli",
+          "descripcion": "Aioli with mustard (2oz).",
+          "precio": 2.00
+        },
+        {
+          "id": 46,
+          "nombre": "Piquetú",
+          "descripcion": "Spicy sauce (2oz).",
+          "precio": 2.00
+        },
+        {
+          "id": 47,
+          "nombre": "Pico de Gallo",
+          "descripcion": "Fresh pico de gallo (2oz).",
+          "precio": 3.00
+        },
+        {
+          "id": 48,
+          "nombre": "HP Sour Cream",
+          "descripcion": "HP sour cream (2oz).",
+          "precio": 3.00
+        },
+        {
+          "id": 49,
+          "nombre": "Honey Mustard",
+          "descripcion": "Mustard with honey.",
+          "precio": 2.00
+        }
+      ]
+    },
+    {
+      "categoria": "SANDWICHES & WRAPS HP",
+      "platos": [
+        {
+          "id": 50,
+          "nombre": "Puerto Rican Steak Sandwich",
+          "descripcion": "Traditional Puerto Rican steak sandwich.",
+          "precio": 12.00
+        },
+        {
+          "id": 51,
+          "nombre": "Puerto Rican Steak Sandwich Combo",
+          "descripcion": "Puerto Rican steak sandwich with sides.",
+          "precio": 15.00
+        },
+        {
+          "id": 52,
+          "nombre": "Philly Cheesesteak Sandwich",
+          "descripcion": "Philly cheesesteak sandwich.",
+          "precio": 15.00
+        },
+        {
+          "id": 53,
+          "nombre": "Philly Cheesesteak Sandwich Combo",
+          "descripcion": "Philly cheesesteak sandwich with sides.",
+          "precio": 16.95
+        },
+        {
+          "id": 54,
+          "nombre": "Burger Wrap",
+          "descripcion": "Burger wrapped in a tortilla.",
+          "precio": 16.95
+        },
+        {
+          "id": 55,
+          "nombre": "Crispy Chicken Wrap",
+          "descripcion": "Crispy chicken wrapped in a tortilla.",
+          "precio": 16.95,
+          "imagen": "assets/menu-photos/Crispy Chicken Wrap.jpeg"
+        }
+      ]
+    },
+    {
+      "categoria": "FUNKY FAVORITES",
+      "platos": [
+        {
+          "id": 56,
+          "nombre": "Alcapurria (Meat Fritters)",
+          "descripcion": "Our classic alcapurria filled with HP tomato-based meat.",
+          "precio": 6.00,
+          "imagen": "assets/menu-photos/alcapurria.jpeg"
+        },
+        {
+          "id": 57,
+          "nombre": "The Mixed HP",
+          "descripcion": "The most creole plate you will ever eat.",
+          "precio": 15.95
+        },
+        {
+          "id": 58,
+          "nombre": "Meat Turnovers",
+          "descripcion": "Turnovers filled with our HP meat with garlic, onion and red bell pepper.",
+          "precio": 6.25,
+          "imagen": "assets/menu-photos/empanadilla de carne.jpeg"
+        },
+        {
+          "id": 59,
+          "nombre": "Philly Cheesesteak Sandwich",
+          "descripcion": "Philly cheesesteak sandwich.",
+          "precio": 15.00
+        },
+        {
+          "id": 60,
+          "nombre": "Maui's Great Burger",
+          "descripcion": "The best burger from the house.",
+          "precio": 16.00
+        }
+      ]
+    },
+    {
+      "categoria": "SIDES HP",
+      "platos": [
+        {
+          "id": 61,
+          "nombre": "Avocado Slice",
+          "descripcion": "Slice of fresh avocado.",
+          "precio": 2.00
+        },
+        {
+          "id": 62,
+          "nombre": "Stewed Beans",
+          "descripcion": "Creole stewed beans.",
+          "precio": 3.00
+        },
+        {
+          "id": 63,
+          "nombre": "Mashed Taro",
+          "descripcion": "Mashed taro.",
+          "precio": 5.25
+        },
+        {
+          "id": 64,
+          "nombre": "French Fries",
+          "descripcion": "Crispy French fries.",
+          "precio": 5.00
+        },
+        {
+          "id": 65,
+          "nombre": "Onion Rings",
+          "descripcion": "Fried onion rings.",
+          "precio": 6.00,
+          "imagen": "assets/menu-photos/Onion Rings.jpeg"
+        },
+        {
+          "id": 66,
+          "nombre": "Sweet Plantains",
+          "descripcion": "Fried sweet plantains.",
+          "precio": 5.00
+        },
+        {
+          "id": 67,
+          "nombre": "Mashed Potatoes",
+          "descripcion": "Mashed potatoes.",
+          "precio": 5.99
+        },
+        {
+          "id": 68,
+          "nombre": "Yellow Rice with Pigeon Peas",
+          "descripcion": "Yellow rice with pigeon peas.",
+          "precio": 6.00
+        },
+        {
+          "id": 69,
+          "nombre": "Tostones",
+          "descripcion": "Fried tostones.",
+          "precio": 6.00
+        },
+        {
+          "id": 70,
+          "nombre": "Plantain Pie",
+          "descripcion": "Yuca plantain pie.",
+          "precio": 6.95
+        },
+        {
+          "id": 71,
+          "nombre": "Rice with Sausage",
+          "descripcion": "Rice with sausage.",
+          "precio": 6.95
+        },
+        {
+          "id": 72,
+          "nombre": "Rice with Beans",
+          "descripcion": "Rice with beans.",
+          "precio": 7.00
+        },
+        {
+          "id": 73,
+          "nombre": "Mofongo",
+          "descripcion": "Traditional mofongo.",
+          "precio": 7.00
+        },
+        {
+          "id": 74,
+          "nombre": "Mamposteao",
+          "descripcion": "Mamposteao plantain.",
+          "precio": 7.00
+        },
+        {
+          "id": 75,
+          "nombre": "Puerto Rican Steak with Onions",
+          "descripcion": "Steak with onions.",
+          "precio": 9.95
+        },
+        {
+          "id": 76,
+          "nombre": "HP Fresh Salad",
+          "descripcion": "Fresh HP salad.",
+          "precio": 9.00
+        },
+        {
+          "id": 77,
+          "nombre": "Salad with Breaded Chicken",
+          "descripcion": "Fresh salad with breaded chicken.",
+          "precio": 14.00
+        },
+        {
+          "id": 78,
+          "nombre": "Pepper Steak Side",
+          "descripcion": "Pepper steak as a side.",
+          "precio": 12.00
+        },
+        {
+          "id": 79,
+          "nombre": "Mac & Cheese",
+          "descripcion": "Macaroni with cheese.",
+          "precio": 12.25
+        },
+        {
+          "id": 80,
+          "nombre": "The Explosive Loaded Fries - HP Meat",
+          "descripcion": "Loaded fries with HP meat.",
+          "precio": 14.95
+        },
+        {
+          "id": 81,
+          "nombre": "The Explosive Loaded Fries - Mac & Cheese",
+          "descripcion": "Loaded fries with mac & cheese.",
+          "precio": 14.95
+        },
+        {
+          "id": 82,
+          "nombre": "The Explosive Loaded Fries - Pepper Steak",
+          "descripcion": "Loaded fries with pepper steak.",
+          "precio": 16.95
+        }
+      ]
+    },
+    {
+      "categoria": "ASIAN FOOD HP",
+      "platos": [
+        {
+          "id": 83,
+          "nombre": "Chinese Combination Dish",
+          "descripcion": "Chinese food combination.",
+          "precio": 16.00
+        },
+        {
+          "id": 84,
+          "nombre": "Chicken Lo Mein",
+          "descripcion": "Chicken lo mein.",
+          "precio": 16.95
+        }
+      ]
+    },
+    {
+      "categoria": "MEXICAN HP",
+      "platos": [
+        {
+          "id": 85,
+          "nombre": "Cheese Quesadilla HP",
+          "descripcion": "Quesadilla with cheese.",
+          "precio": 12.00
+        },
+        {
+          "id": 86,
+          "nombre": "Chicken Fajita Style Quesadilla",
+          "descripcion": "Quesadilla with chicken fajitas.",
+          "precio": 14.95
+        },
+        {
+          "id": 87,
+          "nombre": "Steak Quesadilla",
+          "descripcion": "Quesadilla with steak.",
+          "precio": 14.95
+        }
+      ]
+    },
+    {
+      "categoria": "TACO TUESDAY",
+      "platos": [
+        {
+          "id": 88,
+          "nombre": "Fish Tacos",
+          "descripcion": "Fish tacos special.",
+          "precio": 14.00
+        },
+        {
+          "id": 89,
+          "nombre": "Birria Tacos",
+          "descripcion": "Birria tacos special.",
+          "precio": 14.95
+        }
+      ]
+    },
+    {
+      "categoria": "HP KIDS",
+      "platos": [
+        {
+          "id": 90,
+          "nombre": "Chicken Nuggets",
+          "descripcion": "Chicken nuggets for kids.",
+          "precio": 8.50
+        },
+        {
+          "id": 91,
+          "nombre": "Mac & Cheese Jr.",
+          "descripcion": "Macaroni with cheese for kids.",
+          "precio": 8.50
+        }
+      ]
+    },
+    {
+      "categoria": "COFFEE",
+      "platos": [
+        {
+          "id": 92,
+          "nombre": "Espresso / Americano",
+          "descripcion": "Espresso or Americano coffee.",
+          "precio": 2.00
+        },
+        {
+          "id": 93,
+          "nombre": "Iced Latte",
+          "descripcion": "Iced latte.",
+          "precio": 6.00
+        },
+        {
+          "id": 94,
+          "nombre": "Latte",
+          "descripcion": "Latte with plant milk or oat milk.",
+          "precio": 3.75
+        }
+      ]
+    },
+    {
+      "categoria": "WATER & REFRESHERS",
+      "platos": [
+        {
+          "id": 95,
+          "nombre": "Water",
+          "descripcion": "Purified water.",
+          "precio": 2.00
+        },
+        {
+          "id": 96,
+          "nombre": "Perrier",
+          "descripcion": "Perrier water.",
+          "precio": 3.50
+        },
+        {
+          "id": 97,
+          "nombre": "Lemonade",
+          "descripcion": "Fresh lemonade.",
+          "precio": 7.00
+        },
+        {
+          "id": 98,
+          "nombre": "Strawberry Lemonade",
+          "descripcion": "Lemonade with strawberry.",
+          "precio": 8.00
+        },
+        {
+          "id": 99,
+          "nombre": "Ginger Beer",
+          "descripcion": "Ginger beer beverage.",
+          "precio": 3.50
+        },
+        {
+          "id": 100,
+          "nombre": "Thai Coconut Water",
+          "descripcion": "Thai coconut water.",
+          "precio": 7.00
+        },
+        {
+          "id": 101,
+          "nombre": "Thai Coconut Smoothie",
+          "descripcion": "Thai coconut smoothie.",
+          "precio": 7.00
+        }
+      ]
+    },
+    {
+      "categoria": "SODAS",
+      "platos": [
+        {
+          "id": 102,
+          "nombre": "Coca-Cola",
+          "descripcion": "Coca-Cola.",
+          "precio": 2.50
+        },
+        {
+          "id": 103,
+          "nombre": "Coca-Cola Zero",
+          "descripcion": "Coca-Cola Zero.",
+          "precio": 2.50
+        },
+        {
+          "id": 104,
+          "nombre": "Sprite",
+          "descripcion": "Sprite.",
+          "precio": 2.50
+        },
+        {
+          "id": 105,
+          "nombre": "Sprite Zero",
+          "descripcion": "Sprite Zero.",
+          "precio": 2.50
+        },
+        {
+          "id": 106,
+          "nombre": "Fanta Orange",
+          "descripcion": "Fanta Orange.",
+          "precio": 2.50
+        },
+        {
+          "id": 107,
+          "nombre": "Fanta Grape",
+          "descripcion": "Fanta Grape.",
+          "precio": 2.50
+        },
+        {
+          "id": 108,
+          "nombre": "Coco Rico",
+          "descripcion": "Coco Rico.",
+          "precio": 2.50
+        }
+      ]
+    },
+    {
+      "categoria": "JUICES",
+      "platos": [
+        {
+          "id": 109,
+          "nombre": "Passion Fruit Juice",
+          "descripcion": "Fresh passion fruit juice.",
+          "precio": 5.00
+        },
+        {
+          "id": 110,
+          "nombre": "Orange Juice",
+          "descripcion": "Fresh orange juice.",
+          "precio": 5.00
+        },
+        {
+          "id": 111,
+          "nombre": "Acerola Juice",
+          "descripcion": "Fresh acerola juice.",
+          "precio": 5.00
+        },
+        {
+          "id": 112,
+          "nombre": "Grapefruit Juice",
+          "descripcion": "Fresh grapefruit juice.",
+          "precio": 5.00
+        },
+        {
+          "id": 113,
+          "nombre": "Pink Grapefruit Juice",
+          "descripcion": "Fresh pink grapefruit juice.",
+          "precio": 5.00
+        },
+        {
+          "id": 114,
+          "nombre": "Tamarind Juice",
+          "descripcion": "Fresh tamarind juice.",
+          "precio": 5.00
+        },
+        {
+          "id": 115,
+          "nombre": "Soursop Juice",
+          "descripcion": "Fresh soursop juice.",
+          "precio": 5.00
+        },
+        {
+          "id": 116,
+          "nombre": "Cranberry Juice",
+          "descripcion": "Fresh cranberry juice.",
+          "precio": 5.00
+        }
+      ]
+    },
+    {
+      "categoria": "MILKSHAKES",
+      "platos": [
+        {
+          "id": 117,
+          "nombre": "Vanilla Milkshake",
+          "descripcion": "Vanilla milkshake.",
+          "precio": 9.50
+        },
+        {
+          "id": 118,
+          "nombre": "Strawberry Milkshake",
+          "descripcion": "Strawberry milkshake.",
+          "precio": 9.50
+        },
+        {
+          "id": 119,
+          "nombre": "Chocolate Milkshake",
+          "descripcion": "Chocolate milkshake.",
+          "precio": 9.50
+        },
+        {
+          "id": 120,
+          "nombre": "Cookies Milkshake",
+          "descripcion": "Cookies milkshake.",
+          "precio": 9.50
+        },
+        {
+          "id": 121,
+          "nombre": "Coconut Milkshake",
+          "descripcion": "Coconut milkshake.",
+          "precio": 9.50
+        },
+        {
+          "id": 122,
+          "nombre": "Screwball Milkshake",
+          "descripcion": "Screwball milkshake.",
+          "precio": 10.00
+        }
+      ]
+    },
+    {
+      "categoria": "BEER",
+      "platos": [
+        {
+          "id": 123,
+          "nombre": "Medalla Can",
+          "descripcion": "Medalla beer in a can.",
+          "precio": 2.00
+        },
+        {
+          "id": 124,
+          "nombre": "Medalla",
+          "descripcion": "Medalla beer.",
+          "precio": 3.50
+        },
+        {
+          "id": 125,
+          "nombre": "Michelob Ultra",
+          "descripcion": "Michelob Ultra beer.",
+          "precio": 4.00
+        },
+        {
+          "id": 126,
+          "nombre": "Heineken",
+          "descripcion": "Heineken beer.",
+          "precio": 4.00
+        },
+        {
+          "id": 127,
+          "nombre": "Heineken 0",
+          "descripcion": "Heineken 0 beer.",
+          "precio": 3.00
+        },
+        {
+          "id": 128,
+          "nombre": "Corona",
+          "descripcion": "Corona beer.",
+          "precio": 4.50
+        },
+        {
+          "id": 129,
+          "nombre": "Ocean",
+          "descripcion": "Ocean beer.",
+          "precio": 5.50
+        },
+        {
+          "id": 130,
+          "nombre": "Craft Beers LAB",
+          "descripcion": "American Wheat, Lab Blonde, Lab BDR, Lab IPA, Lab Mambo, Lab MayaWest, Lab Ruby, SJU, Lab.",
+          "precio": 5.50
+        }
+      ]
+    },
+    {
+      "categoria": "SANGRÍA",
+      "platos": [
+        {
+          "id": 131,
+          "nombre": "Red Sangría",
+          "descripcion": "Red sangría.",
+          "precio": 9.00
+        },
+        {
+          "id": 132,
+          "nombre": "Green Sangría",
+          "descripcion": "Green sangría.",
+          "precio": 9.00
+        }
+      ]
+    },
+    {
+      "categoria": "MOJITOS",
+      "platos": [
+        {
+          "id": 133,
+          "nombre": "Original Mojito",
+          "descripcion": "Original mojito.",
+          "precio": 10.00
+        },
+        {
+          "id": 134,
+          "nombre": "Coconut Mojito",
+          "descripcion": "Coconut mojito.",
+          "precio": 11.00
+        },
+        {
+          "id": 135,
+          "nombre": "Passion Fruit Mojito",
+          "descripcion": "Passion fruit mojito.",
+          "precio": 11.00
+        },
+        {
+          "id": 136,
+          "nombre": "Tamarind Mojito",
+          "descripcion": "Tamarind mojito.",
+          "precio": 11.00
+        },
+        {
+          "id": 137,
+          "nombre": "Strawberry Mojito",
+          "descripcion": "Strawberry mojito.",
+          "precio": 11.00
+        },
+        {
+          "id": 138,
+          "nombre": "Soursop Mojito",
+          "descripcion": "Soursop mojito.",
+          "precio": 11.00
+        },
+        {
+          "id": 139,
+          "nombre": "Pama Mojito",
+          "descripcion": "Pama mojito.",
+          "precio": 14.00
+        }
+      ]
+    },
+    {
+      "categoria": "MEGA MOJITOS",
+      "platos": [
+        {
+          "id": 140,
+          "nombre": "Mega Mojito Original",
+          "descripcion": "Mega mojito original. Add your favorite beer (except Ocean).",
+          "precio": 15.00
+        },
+        {
+          "id": 141,
+          "nombre": "Mega Mojito Coconut",
+          "descripcion": "Mega mojito coconut. Add your favorite beer (except Ocean).",
+          "precio": 15.00
+        },
+        {
+          "id": 142,
+          "nombre": "Mega Mojito Passion Fruit",
+          "descripcion": "Mega mojito passion fruit. Add your favorite beer (except Ocean).",
+          "precio": 15.00
+        },
+        {
+          "id": 143,
+          "nombre": "Mega Mojito Tamarind",
+          "descripcion": "Mega mojito tamarind. Add your favorite beer (except Ocean).",
+          "precio": 15.00
+        },
+        {
+          "id": 144,
+          "nombre": "Mega Mojito Strawberry",
+          "descripcion": "Mega mojito strawberry. Add your favorite beer (except Ocean).",
+          "precio": 15.00
+        },
+        {
+          "id": 145,
+          "nombre": "Mega Mojito Grapefruit",
+          "descripcion": "Mega mojito grapefruit. Add your favorite beer (except Ocean).",
+          "precio": 15.00
+        }
+      ]
+    },
+    {
+      "categoria": "MARGARITAS",
+      "platos": [
+        {
+          "id": 146,
+          "nombre": "Original Margarita",
+          "descripcion": "Original margarita. Make it frozen for an additional $2.",
+          "precio": 10.00
+        },
+        {
+          "id": 147,
+          "nombre": "Coconut Margarita",
+          "descripcion": "Coconut margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        },
+        {
+          "id": 148,
+          "nombre": "Passion Fruit Margarita",
+          "descripcion": "Passion fruit margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        },
+        {
+          "id": 149,
+          "nombre": "Tamarind Margarita",
+          "descripcion": "Tamarind margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        },
+        {
+          "id": 150,
+          "nombre": "Strawberry Margarita",
+          "descripcion": "Strawberry margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        },
+        {
+          "id": 151,
+          "nombre": "Soursop Margarita",
+          "descripcion": "Soursop margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        },
+        {
+          "id": 152,
+          "nombre": "Lemon Margarita",
+          "descripcion": "Lemon margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        },
+        {
+          "id": 153,
+          "nombre": "Pama Margarita",
+          "descripcion": "Pama margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        },
+        {
+          "id": 154,
+          "nombre": "Spicy Margarita",
+          "descripcion": "Spicy margarita. Make it frozen for an additional $2.",
+          "precio": 12.00
+        }
+      ]
+    },
+    {
+      "categoria": "MEZCALITAS",
+      "platos": [
+        {
+          "id": 155,
+          "nombre": "Original Mezcalita",
+          "descripcion": "Original mezcalita.",
+          "precio": 13.00
+        },
+        {
+          "id": 156,
+          "nombre": "Coconut Mezcalita",
+          "descripcion": "Coconut mezcalita.",
+          "precio": 14.00
+        },
+        {
+          "id": 157,
+          "nombre": "Passion Fruit Mezcalita",
+          "descripcion": "Passion fruit mezcalita.",
+          "precio": 14.00
+        },
+        {
+          "id": 158,
+          "nombre": "Tamarind Mezcalita",
+          "descripcion": "Tamarind mezcalita.",
+          "precio": 14.00
+        },
+        {
+          "id": 159,
+          "nombre": "Strawberry Mezcalita",
+          "descripcion": "Strawberry mezcalita.",
+          "precio": 14.00
+        },
+        {
+          "id": 160,
+          "nombre": "Soursop Mezcalita",
+          "descripcion": "Soursop mezcalita.",
+          "precio": 14.00
+        },
+        {
+          "id": 161,
+          "nombre": "Lemon Mezcalita",
+          "descripcion": "Lemon mezcalita.",
+          "precio": 14.00
+        },
+        {
+          "id": 162,
+          "nombre": "Pama Mezcalita",
+          "descripcion": "Pama mezcalita.",
+          "precio": 14.00
+        },
+        {
+          "id": 163,
+          "nombre": "Spicy Mezcalita",
+          "descripcion": "Spicy mezcalita.",
+          "precio": 14.00
+        }
+      ]
+    },
+    {
+      "categoria": "COCKTAIL",
+      "platos": [
+        {
+          "id": 164,
+          "nombre": "Piña Colada Virgin",
+          "descripcion": "Virgin piña colada without alcohol.",
+          "precio": 8.00
+        },
+        {
+          "id": 165,
+          "nombre": "Moscow Mule",
+          "descripcion": "Moscow Mule.",
+          "precio": 10.00
+        },
+        {
+          "id": 166,
+          "nombre": "London Mule",
+          "descripcion": "London Mule.",
+          "precio": 10.00
+        },
+        {
+          "id": 167,
+          "nombre": "Aperol Spritz",
+          "descripcion": "Aperol Spritz.",
+          "precio": 10.00
+        },
+        {
+          "id": 168,
+          "nombre": "Blackout",
+          "descripcion": "Blackout cocktail.",
+          "precio": 10.00
+        },
+        {
+          "id": 169,
+          "nombre": "Cosmopolitan",
+          "descripcion": "Cosmopolitan.",
+          "precio": 10.00
+        },
+        {
+          "id": 170,
+          "nombre": "Piña Colada Alcohol",
+          "descripcion": "Piña colada with alcohol.",
+          "precio": 10.00
+        },
+        {
+          "id": 171,
+          "nombre": "Mud Slide",
+          "descripcion": "Mud Slide.",
+          "precio": 12.00
+        },
+        {
+          "id": 172,
+          "nombre": "Espresso Martini",
+          "descripcion": "Espresso Martini.",
+          "precio": 12.00
+        },
+        {
+          "id": 173,
+          "nombre": "Cantaritos",
+          "descripcion": "Cantaritos.",
+          "precio": 12.00
+        }
+      ]
+    }
+  ],
+  "nota": "Substitutions and side changes may incur an additional charge."
+}
